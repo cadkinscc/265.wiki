@@ -1,4 +1,5 @@
-In this lab, we worked with Ansible as an automation tool.
- ![](https://imgur.com/a/HAYPgAA)
-![](https://imgur.com/a/d5N6cHf)
-One issue I had was I was unable to run the ansible install command on wks01. To fix this issue I ran this command in an admin powershell. Set-ExecutionPolicy RemoteSigned
+In this lab, we worked with Ansible as an automation tool. 
+When trying to do passwordless ssh to ansible2 I had an issue where it would not work due to the public key not being found even after sending it through ssh copy. To fix this I used rsync to transfer the RSA key and they modified the sshd config file to point to that file instead of the .ssh path it defaults to. 
+https://imgur.com/a/HAYPgAA
+https://imgur.com/a/d5N6cHf
+When doing the windows section of the lab I had an issue with mgmt01 being so slow I opened PowerShell before going to a class and it still had not opened by the time my class was over so I switched to using wks01 and it fixed this issue for the most part but it was still a little bit slow. Another issue I had was I was unable to run the ansible install command on wks01. To fix this issue I ran this command in an admin PowerShell. Set-ExecutionPolicy RemoteSigned.
