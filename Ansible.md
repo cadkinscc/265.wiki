@@ -3,3 +3,5 @@ When trying to do passwordless ssh to ansible2 I had an issue where it would not
 https://imgur.com/a/HAYPgAA
 https://imgur.com/a/d5N6cHf
 When doing the windows section of the lab I had an issue with mgmt01 being so slow I opened PowerShell before going to a class and it still had not opened by the time my class was over so I switched to using wks01 and it fixed this issue for the most part but it was still a little bit slow. Another issue I had was I was unable to run the ansible install command on wks01. To fix this issue I ran this command in an admin PowerShell. Set-ExecutionPolicy RemoteSigned.
+
+Here is a [link](https://github.com/cadkinscc/265) to all the files used in this project. 
